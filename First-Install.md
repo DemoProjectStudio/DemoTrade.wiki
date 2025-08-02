@@ -1,10 +1,6 @@
-{% hint style="success" %}
+
 ```
 Where are you going
 
-/
-mods/DemoTrade.jar
+/mods/DemoTrade.jar
 ```
-{% endhint %}
-
-\
